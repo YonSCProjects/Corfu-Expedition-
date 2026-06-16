@@ -1,28 +1,70 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Durrell Expedition</title>
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#617143">
+  <meta name="description" content="The Durrell Expedition — a family literary adventure for Corfu, inspired by Gerald Durrell's My Family and Other Animals.">
+  <title>The Durrell Expedition</title>
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Home-screen icons -->
+  <link rel="icon" href="assets/svg/gecko.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Durrell">
 </head>
 <body>
-<div id="app">
-  <header>
-    <img src="assets/svg/gecko.svg" alt="" class="logo">
-    <div>
-      <h1>The Durrell Expedition</h1>
-      <p>An Invitation to Wonder</p>
-    </div>
-  </header>
-  <main id="screen"></main>
-  <nav>
-    <button id="prev">Back</button>
-    <button id="home">Notebook</button>
-    <button id="next">Next</button>
-  </nav>
-</div>
-<script src="app.js"></script>
+  <!-- ===================================================================
+       APP SHELL
+       The notebook "cover". Everything inside #view is drawn by app.js.
+       To change wording in the screens, edit app/data/game.json — not here.
+  ==================================================================== -->
+  <div id="app">
+
+    <header class="masthead">
+      <a class="masthead__brand" href="#/" aria-label="Go to the notebook cover">
+        <img src="assets/svg/gecko.svg" alt="" class="masthead__logo" width="48" height="48">
+        <span class="masthead__titles">
+          <span class="masthead__title">The Durrell Expedition</span>
+          <span class="masthead__subtitle">An Invitation to Wonder</span>
+        </span>
+      </a>
+      <button id="installBtn" class="masthead__install" hidden type="button">Install</button>
+    </header>
+
+    <!-- Notebook pages are rendered here -->
+    <main id="view" class="page" tabindex="-1"></main>
+
+    <!-- Gentle helper mascot -->
+    <button id="geckoHelper" class="gecko-helper" type="button" hidden aria-live="polite">
+      <img src="assets/svg/gecko.svg" alt="Gecko guide" width="40" height="40">
+      <span id="geckoTip" class="gecko-helper__tip"></span>
+    </button>
+
+    <!-- Primary navigation -->
+    <nav class="tabbar" aria-label="Main sections">
+      <a class="tabbar__item" href="#/" data-tab="home">
+        <span class="tabbar__icon">📔</span><span class="tabbar__label">Notebook</span>
+      </a>
+      <a class="tabbar__item" href="#/field-guide" data-tab="field-guide">
+        <span class="tabbar__icon">🦎</span><span class="tabbar__label">Field Guide</span>
+      </a>
+      <a class="tabbar__item" href="#/journal" data-tab="journal">
+        <span class="tabbar__icon">✒️</span><span class="tabbar__label">Journal</span>
+      </a>
+      <a class="tabbar__item" href="#/settings" data-tab="settings">
+        <span class="tabbar__icon">⚙️</span><span class="tabbar__label">Settings</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Small toast for confirmations -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
 </body>
 </html>
