@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "title": "The Durrell Expedition",
+    "subtitle": "An Invitation to Wonder",
+    "version": "2.0 MVP",
+    "created": "2026-06-15",
+    "note": "Uses chapter/scene references only. Read all excerpts from your own copy of My Family and Other Animals."
+  },
+  "locations": [
+    {
+      "id": "corfu_town",
+      "name": "Corfu Old Town",
+      "use": "Arrival, people, old streets, café observation",
+      "gps": "39.6243, 19.9217"
+    },
+    {
+      "id": "kalami",
+      "name": "Kalami Bay / The White House area",
+      "use": "Durrell literary atmosphere, sea missions",
+      "gps": "39.7445, 19.9360"
+    },
+    {
+      "id": "kouloura",
+      "name": "Kouloura harbour",
+      "use": "Boats, coast, observation, map fragment",
+      "gps": "39.7525, 19.9425"
+    },
+    {
+      "id": "agni",
+      "name": "Agni Bay",
+      "use": "Rock pools, shells, sea lunch",
+      "gps": "39.7316, 19.9153"
+    },
+    {
+      "id": "olive",
+      "name": "Any accessible olive grove or old olive tree",
+      "use": "Day 4 slow-looking missions",
+      "gps": "Flexible"
+    },
+    {
+      "id": "viewpoint",
+      "name": "Any quiet sea viewpoint",
+      "use": "Day 5 final reflection",
+      "gps": "Flexible"
+    }
+  ],
+  "roles": [
+    "Chief Observer",
+    "Navigator",
+    "Expedition Photographer",
+    "Story Keeper",
+    "Creature Specialist",
+    "Kindness Officer"
+  ],
+  "daily_keys": [
+    "LOOK",
+    "LISTEN",
+    "ASK",
+    "CARE",
+    "PROTECT"
+  ],
+  "days": [
+    {
+      "day": 1,
+      "title": "Learning to Look",
+      "theme": "Observation",
+      "key": "LOOK",
+      "suggested_location": "Your accommodation area, Corfu Old Town, or any first-day walk.",
+      "reading": "Opening pages of Chapter 1, the family's arrival and first impressions. Stop after the family has begun to sense Corfu as a new world.",
+      "morning_question": "What did Gerry notice that most people would ignore?",
+      "nikos_letter": "Dear Explorers,\n\nMany visitors arrive carrying cameras. Very few arrive carrying curiosity. Gerald Durrell discovered that every corner of this island contained an adventure. Today I ask only one thing: slow down. Corfu does not reveal herself to people who hurry.\n\n- Nikos",
+      "missions": [
+        {
+          "type": "timer",
+          "title": "The Two-Minute Olive Tree",
+          "text": "Find an olive tree or another old tree. Stand beneath it silently for exactly two minutes. After the first minute, look again. What appeared that you missed at first?"
+        },
+        {
+          "type": "photo",
+          "title": "The Smallest Wonder",
+          "text": "Photograph the smallest living creature you can find without touching or disturbing it. Caption: Why would Gerry have stopped here?"
+        },
+        {
+          "type": "audio",
+          "title": "The Sound of Corfu",
+          "text": "Close your eyes for 30 seconds. Record 10 seconds of the most interesting sound you hear."
+        },
+        {
+          "type": "text",
+          "title": "Five Greens",
+          "text": "Find five different greens: leaf, shutter, sea, moss, herb, pine, cactus, boat paint. Write or photograph them."
+        },
+        {
+          "type": "family",
+          "title": "Become the Guide",
+          "text": "Each family member shows everyone one thing they had not noticed before."
+        }
+      ],
+      "puzzle": {
+        "title": "Gecko Riddle",
+        "question": "I am everywhere, yet most visitors never see me. I wait on walls and vanish when hurried feet approach. What am I?",
+        "answer": "Gecko"
+      },
+      "reflection": "Today I stopped because...",
+      "notebook": "First key unlocked: LOOK. First stamp: Gecko."
+    },
+    {
+      "day": 2,
+      "title": "Every Person Is a Story",
+      "theme": "People, humour, respectful observation",
+      "key": "LISTEN",
+      "suggested_location": "Corfu Old Town, Liston, Campiello, Old Port, or any village square.",
+      "reading": "A section introducing Spiro or another memorable Corfiot character. Focus on why Durrell makes people unforgettable.",
+      "morning_question": "Why did Gerry remember this person?",
+      "nikos_letter": "Dear Explorers,\n\nYesterday you learned to look. Today you must learn to listen. Corfu is not made only of stones, trees and coves. It is made of voices, gestures, habits and stories. Please observe respectfully. Do not turn people into exhibits. Let them remain people.\n\n- Nikos",
+      "missions": [
+        {
+          "type": "observation",
+          "title": "Someone Working",
+          "text": "Find someone working: waiter, baker, gardener, fisherman, shopkeeper. Watch respectfully for one minute. What small detail shows skill or care?"
+        },
+        {
+          "type": "photo",
+          "title": "The Old Door",
+          "text": "Photograph an old doorway. Invent who may have walked through it 100 years ago. Youngest: funniest answer. Oldest: most believable answer."
+        },
+        {
+          "type": "imagination",
+          "title": "The Cat Parliament",
+          "text": "Find a Corfu cat. Do not approach. If this cat were mayor, what law would it pass?"
+        },
+        {
+          "type": "writing",
+          "title": "Durrell Description",
+          "text": "Choose one person Gerry might have written about. Do not photograph them. Describe hat, shoes, voice, pace, expression."
+        },
+        {
+          "type": "quiet",
+          "title": "Café Listening",
+          "text": "Sit for 7 minutes with no phones. How many languages, rhythms, bells, cups, chairs, footsteps can you hear?"
+        }
+      ],
+      "puzzle": {
+        "title": "Three Sketches",
+        "question": "A fisherman, a cat, and a baker appear on the page. What do they have in common?",
+        "answer": "They are all part of Corfu's story."
+      },
+      "reflection": "Today I listened when...",
+      "notebook": "Second key unlocked: LISTEN. Second stamp: Blue Boat."
+    },
+    {
+      "day": 3,
+      "title": "Worlds Beneath the Surface",
+      "theme": "The sea and hidden life",
+      "key": "ASK",
+      "suggested_location": "Kalami Bay, Kouloura, Agni Bay, or another calm accessible coast.",
+      "reading": "A sea, bay, or animal-discovery scene from your copy. Focus on how a small place becomes a whole world.",
+      "morning_question": "How much life exists where the sea touches the land?",
+      "nikos_letter": "Dear Explorers,\n\nGerry knew that a rock pool could be as exciting as a jungle. Today the sea is not scenery. It is a library written in shells, ripples, fish shadows and stones. Your task is not to conquer it. Your task is to ask better questions.\n\n- Nikos",
+      "missions": [
+        {
+          "type": "timer",
+          "title": "Three Minutes by the Sea",
+          "text": "Sit beside the sea for three silent minutes. What moved first: water, bird, boat, fish, wind, person, cloud?"
+        },
+        {
+          "type": "photo",
+          "title": "Proof the Sea Is Alive",
+          "text": "Do not photograph the view. Photograph evidence of life: shell, seaweed, gull, crab hole, fish, barnacle, feather, net."
+        },
+        {
+          "type": "science",
+          "title": "Rock Pool Etiquette",
+          "text": "Find a tiny coastal creature. Do not touch. Do not remove stones unless necessary, and replace them exactly. What might its day be like?"
+        },
+        {
+          "type": "question",
+          "title": "Question Lunch",
+          "text": "At lunch, each person asks one question nobody knows the answer to. Do not Google until evening."
+        },
+        {
+          "type": "game",
+          "title": "The Lighthouse",
+          "text": "One player silently points to a detail: boat, bird, cloud, cave, rope, buoy. Others try to find it."
+        }
+      ],
+      "puzzle": {
+        "title": "Map Edges",
+        "question": "Place Days 1, 2 and 3 map fragments together. Which direction does the gecko face now?",
+        "answer": "Inland / toward the olive groves."
+      },
+      "reflection": "Today I asked...",
+      "notebook": "Third key unlocked: ASK. Third stamp: Shell."
+    },
+    {
+      "day": 4,
+      "title": "The Trees That Remember",
+      "theme": "Time, care, old olive trees",
+      "key": "CARE",
+      "suggested_location": "Accessible olive grove, old olive tree, village path, or countryside walk.",
+      "reading": "A countryside wandering scene from your copy: olive groves, insects, reptiles, birds, or Gerry moving slowly through the island.",
+      "morning_question": "Why do you think wandering without a plan helped Gerry discover more?",
+      "nikos_letter": "Dear Explorers,\n\nWhen I was young, I believed books were the safest place for stories. I was wrong. Some stories are safer in trees. Today we visit the old storytellers of Corfu: the olives. They remember storms, summers, harvests, wars, children, goats and tourists. Listen with your hands and eyes.\n\n- Nikos",
+      "missions": [
+        {
+          "type": "slow",
+          "title": "The Silent Tree",
+          "text": "Find the oldest olive tree you can. Do not photograph it yet. Walk around it. Touch the bark gently. Smell the leaves. Only after everyone shares one observation may you photograph it."
+        },
+        {
+          "type": "drawing",
+          "title": "Tree Face",
+          "text": "Youngest explorer: find a face in the bark and draw it."
+        },
+        {
+          "type": "estimation",
+          "title": "How Old?",
+          "text": "Estimate the tree's age. What clues did you use: trunk width, hollows, twists, scars, branches?"
+        },
+        {
+          "type": "micro",
+          "title": "One Square Metre",
+          "text": "Study one square metre of ground for five minutes. Find: insect, leaf, seed, shadow, mystery."
+        },
+        {
+          "type": "kindness",
+          "title": "Leave It Better",
+          "text": "Safely pick up three small pieces of litter, if present. If none, choose one way to show care for this place."
+        }
+      ],
+      "puzzle": {
+        "title": "Nikos' Confession",
+        "question": "Nikos says he found something years ago but did not understand it. Based on the four keys so far, what do you think he found?",
+        "answer": "A way of looking / curiosity / the Naturalist's Code."
+      },
+      "reflection": "Today I cared by...",
+      "notebook": "Fourth key unlocked: CARE. Fourth stamp: Olive Leaf."
+    },
+    {
+      "day": 5,
+      "title": "The Last Page",
+      "theme": "Legacy and protection",
+      "key": "PROTECT",
+      "suggested_location": "A quiet viewpoint, beach at sunset, or meaningful family-chosen place.",
+      "reading": "A final selected passage from your copy that captures Durrell's affection for nature, Corfu, or his family. Ask what feeling remains after reading.",
+      "morning_question": "What do you think Gerry wanted people to feel after finishing this book?",
+      "nikos_letter": "Dear Friends,\n\nI must tell you the truth. There was never a notebook hidden under stones or locked in a drawer. Gerry's notebook was a way of looking. You have been writing it all week. Today you do not solve the final clue. You create the final page.\n\n- Nikos",
+      "missions": [
+        {
+          "type": "freewalk",
+          "title": "Curiosity Chooses the Route",
+          "text": "Walk for 15 minutes without following the app. If someone says 'Let's see what's over there,' go."
+        },
+        {
+          "type": "leader",
+          "title": "Youngest Leads",
+          "text": "For 15 minutes the youngest explorer leads. Everyone follows respectfully."
+        },
+        {
+          "type": "place",
+          "title": "Oldest Chooses",
+          "text": "The oldest child chooses a place to sit. Not famous. Just right."
+        },
+        {
+          "type": "circle",
+          "title": "Family Circle",
+          "text": "Answer: What made you laugh? What surprised you? Which creature will you remember? Which place felt magical? How has Corfu changed you?"
+        },
+        {
+          "type": "photo",
+          "title": "Our Family and Other Animals",
+          "text": "Take the final family photo. It does not need to be perfect. It needs to be true."
+        }
+      ],
+      "puzzle": {
+        "title": "The Naturalist's Code",
+        "question": "Combine the five keys.",
+        "answer": "LOOK - LISTEN - ASK - CARE - PROTECT"
+      },
+      "reflection": "This week changed the way I...",
+      "notebook": "Fifth key unlocked: PROTECT. Final stamp: Open Notebook."
+    }
+  ],
+  "field_guide": [
+    {
+      "name": "Mediterranean House Gecko",
+      "spot": "Walls near lights at dusk",
+      "kid_fact": "It can walk on walls because of tiny structures on its toes.",
+      "durrell_link": "A perfect symbol for small wonders that disappear if you rush."
+    },
+    {
+      "name": "Cicada",
+      "spot": "Olive groves and pine areas in hot weather",
+      "kid_fact": "The loud song is made by males using vibrating membranes.",
+      "durrell_link": "A sound of Mediterranean summer and patient listening."
+    },
+    {
+      "name": "Olive Tree",
+      "spot": "Everywhere in Corfu",
+      "kid_fact": "Old trunks twist, hollow and regrow; some may be centuries old.",
+      "durrell_link": "A living archive of the island."
+    },
+    {
+      "name": "Corfu Cat",
+      "spot": "Villages, tavernas, harbours",
+      "kid_fact": "Cats often become part of neighbourhood life.",
+      "durrell_link": "Good Durrell characters: independent, comic, and full of personality."
+    },
+    {
+      "name": "Rock Pool Crab",
+      "spot": "Rocky shorelines",
+      "kid_fact": "Crabs hide quickly and use claws for food and defence.",
+      "durrell_link": "Tiny drama beneath the surface."
+    },
+    {
+      "name": "Swallow / Swift",
+      "spot": "Old Town skies and village roofs",
+      "kid_fact": "They catch insects in flight.",
+      "durrell_link": "A reason to look up, not just ahead."
+    },
+    {
+      "name": "Butterfly",
+      "spot": "Wildflowers, gardens, paths",
+      "kid_fact": "Butterflies taste with their feet.",
+      "durrell_link": "A reminder to observe gently."
+    },
+    {
+      "name": "Sea Urchin",
+      "spot": "Clear rocky water",
+      "kid_fact": "Important grazer; do not touch with bare feet.",
+      "durrell_link": "Beautiful, strange, and best admired respectfully."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "The Durrell Expedition",
+  "short_name": "Durrell",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f6edda",
+  "theme_color": "#617143",
+  "icons": [
+    {
+      "src": "assets/svg/gecko.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
