@@ -1133,13 +1133,29 @@ const TIPS = {
   journal: "Print this as a keepsake at the end of the trip.",
   settings: "Everything stays on your device.",
 };
+let geckoHideTimer = null;
+function hideGeckoTip() {
+  const helper = $("#geckoHelper");
+  helper.hidden = true;
+  document.body.classList.remove("has-helper");
+  clearTimeout(geckoHideTimer);
+}
 function showGeckoTip(parts) {
   const helper = $("#geckoHelper");
   const tip = $("#geckoTip");
   const key = parts[0] || "home";
   const text = TIPS[key];
-  if (text) { tip.textContent = text; helper.hidden = false; }
-  else helper.hidden = true;
+  clearTimeout(geckoHideTimer);
+  if (text) {
+    tip.textContent = text;
+    helper.hidden = false;
+    // Reserve room so the tip never covers the Back/Next buttons.
+    document.body.classList.add("has-helper");
+    // Fade away on its own so it isn't in the way for long.
+    geckoHideTimer = setTimeout(hideGeckoTip, 9000);
+  } else {
+    hideGeckoTip();
+  }
 }
 
 /* ============================ SETTINGS APPLY ============================ */
@@ -1188,6 +1204,8 @@ async function boot() {
     return;
   }
   window.addEventListener("hashchange", render);
+  // Tap the gecko tip to dismiss it immediately.
+  $("#geckoHelper").addEventListener("click", hideGeckoTip);
   if (!location.hash) location.hash = "#/";
   render();
 

@@ -39,10 +39,11 @@
     <!-- Notebook pages are rendered here -->
     <main id="view" class="page" tabindex="-1"></main>
 
-    <!-- Gentle helper mascot -->
-    <button id="geckoHelper" class="gecko-helper" type="button" hidden aria-live="polite">
+    <!-- Gentle helper mascot. Tap anywhere on it to dismiss; it also fades on its own. -->
+    <button id="geckoHelper" class="gecko-helper" type="button" hidden aria-label="Hide the gecko's tip">
       <img src="assets/svg/gecko.svg" alt="Gecko guide" width="40" height="40">
-      <span id="geckoTip" class="gecko-helper__tip"></span>
+      <span id="geckoTip" class="gecko-helper__tip" aria-live="polite"></span>
+      <span class="gecko-helper__close" aria-hidden="true">×</span>
     </button>
 
     <!-- Primary navigation -->

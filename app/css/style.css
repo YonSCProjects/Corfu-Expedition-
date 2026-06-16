@@ -71,7 +71,9 @@ body {
   max-width: var(--shell-max);
   min-height: 100vh;
   margin: 0 auto;
-  padding-bottom: calc(76px + var(--safe-bottom));
+  /* Bottom clearance for the tab bar. When the gecko tip is visible, body.has-helper
+     adds extra room (see below) so it never covers the Back/Next buttons. */
+  padding-bottom: calc(84px + var(--safe-bottom));
   background-color: var(--paper);
   background-image:
     radial-gradient(120% 90% at 50% -10%, #fbf4df 0%, rgba(251,244,223,0) 55%),
@@ -430,6 +432,10 @@ textarea { min-height: 96px; resize: vertical; line-height: 1.5; }
 .dl b { color: var(--olive-dark); }
 
 /* ============================ GECKO HELPER ============================ */
+/* While the floating tip is shown, reserve extra bottom space so it never
+   overlaps the in-page Back/Next buttons (the last content on a page). */
+body.has-helper #app { padding-bottom: calc(150px + var(--safe-bottom)); }
+
 .gecko-helper {
   position: fixed;
   right: 14px;
@@ -449,6 +455,17 @@ textarea { min-height: 96px; resize: vertical; line-height: 1.5; }
 }
 .gecko-helper img { flex: none; transform: rotate(-8deg); }
 .gecko-helper__tip { font-family: var(--hand); font-size: 0.98rem; color: var(--olive-dark); }
+.gecko-helper__close {
+  flex: none;
+  margin-left: 2px;
+  width: 22px; height: 22px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: rgba(95,113,66,0.14);
+  color: var(--olive-dark);
+  font-size: 0.95rem;
+  line-height: 1;
+}
 @keyframes floaty { 50% { transform: translateY(-5px); } }
 @media (prefers-reduced-motion: reduce) { .gecko-helper { animation: none; } }
 
